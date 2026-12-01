@@ -4,28 +4,394 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tutor AI CPNS · Latihan SKD Setiap Hari, Dibahas AI Sampai Paham</title>
-<meta name="description" content="Latihan SKD CPNS 10 soal sehari dari HP, pembahasan AI sampai paham. Coba gratis 1 hari, lanjut 30 hari Rp35 ribu.">
-<meta property="og:title" content="Tutor AI CPNS · Coba Latihan SKD Gratis 1 Hari">
-<meta property="og:description" content="Latihan SKD 10 soal sehari dari HP, pembahasan AI sampai paham. Coba gratis 1 hari, lanjut 30 hari Rp35 ribu.">
+<meta name="description" content="Latihan SKD CPNS 10 soal sehari dari HP, pembahasan AI sampai paham, soal salah diulang otomatis, tryout SKD, dan rapor. 30 hari Rp35 ribu + bonus PDF. Coba gratis 1 hari.">
+<meta property="og:title" content="Tutor AI CPNS · Latihan SKD Setiap Hari, Dibahas AI Sampai Paham">
+<meta property="og:description" content="Latihan SKD 10 soal sehari dari HP, pembahasan AI sampai paham. 30 hari Rp35 ribu + bonus PDF. Coba gratis 1 hari.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://agungswn.github.io/tutor-cpns/">
+<meta property="og:site_name" content="Tutor AI CPNS">
 <meta property="og:image" content="https://cdn.orderhero.id/users/6a8ed0eb1f1f4847f4200bcf/uploads/2026/12/01/716a580fffb5d8291f2a0948.jpg">
+<meta property="og:image:secure_url" content="https://cdn.orderhero.id/users/6a8ed0eb1f1f4847f4200bcf/uploads/2026/12/01/716a580fffb5d8291f2a0948.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1080">
 <meta property="og:image:height" content="1350">
+<meta property="og:image:alt" content="Tutor AI CPNS - latihan SKD 30 hari, coba gratis 1 hari">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#05362a">
+<meta name="twitter:image" content="https://cdn.orderhero.id/users/6a8ed0eb1f1f4847f4200bcf/uploads/2026/12/01/716a580fffb5d8291f2a0948.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  html, body { margin: 0; height: 100%; background: #05362a; }
-  iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+  :root {
+    --laut-1: #0a2e6e; --laut-2: #1257b8; --laut-3: #0aa5b8;
+    --biru-muda: #e9f1ff; --toska-muda: #e3f8fa; --hijau: #12925c; --hijau-muda: #e3f7ec;
+    --merah: #d93a3a; --merah-muda: #fdecec; --kuning: #b7791f; --kuning-muda: #fff5dc;
+    --abu: #5f6b85; --garis: #e4e9f2; --latar: #f3f7fc; --teks: #16213a;
+    --bayang: 0 10px 30px rgba(18,52,110,.10), 0 2px 6px rgba(18,52,110,.06);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; color: var(--teks); background: var(--latar); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wadah { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { line-height: 1.25; margin: 0; }
+  h2 { font-size: clamp(24px, 4vw, 34px); font-weight: 800; text-align: center; }
+  .sub { color: var(--abu); text-align: center; max-width: 620px; margin: 10px auto 0; }
+  section { padding: 72px 0; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 15px 26px; border-radius: 16px; font-weight: 700; font-size: 16px; text-decoration: none; border: 0; cursor: pointer;
+    background: linear-gradient(135deg, #1ac27c, var(--hijau)); color: #fff; box-shadow: 0 10px 24px rgba(18,146,92,.32);
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(18,146,92,.38); }
+  .btn-garis { background: rgba(255,255,255,.14); border: 1.5px solid rgba(255,255,255,.5); box-shadow: none; }
+
+  /* ===== HERO ===== */
+  .hero { background: linear-gradient(125deg, var(--laut-1) 0%, var(--laut-2) 55%, var(--laut-3) 100%); color: #fff; padding: 0; position: relative; overflow: hidden; }
+  .nav { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; }
+  .merek { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; }
+  .merek span.ikon { width: 38px; height: 38px; border-radius: 12px; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.3); display: grid; place-items: center; font-size: 20px; }
+  .nav a { font-size: 14px; font-weight: 600; text-decoration: none; opacity: .9; }
+  .hero-isi { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: center; padding: 30px 0 40px; }
+  .pita { display: inline-block; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.3); padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 500; margin-bottom: 16px; }
+  .hero h1 { font-size: clamp(30px, 5.2vw, 50px); font-weight: 800; letter-spacing: -.5px; }
+  .hero h1 em { font-style: normal; background: linear-gradient(90deg, #8ff3ff, #c9ffe4); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero p.lead { font-size: 17px; opacity: .92; margin: 16px 0 26px; max-width: 540px; }
+  .hero .aksi { display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero .catatan { font-size: 13px; opacity: .85; margin-top: 14px; }
+  .ombak { display: block; width: 100%; height: 70px; margin-bottom: -1px; }
+  .ombak use { animation: gerak 18s cubic-bezier(.55,.5,.45,.5) infinite; }
+  .ombak use:nth-child(1) { animation-delay: -2s; animation-duration: 9s; }
+  .ombak use:nth-child(2) { animation-delay: -4s; animation-duration: 13s; }
+  .ombak use:nth-child(3) { animation-delay: -5s; animation-duration: 18s; }
+  @keyframes gerak { 0% { transform: translate3d(-90px,0,0); } 100% { transform: translate3d(85px,0,0); } }
+  @media (prefers-reduced-motion: reduce) { .ombak use { animation: none; } }
+
+  .lbl { display: inline-block; font-size: 10px; font-weight: 600; padding: 2px 8px; border-radius: 99px; background: var(--biru-muda); color: var(--laut-2); margin-right: 4px; }
+  .gelembung { position: absolute; z-index: 2; background: #fff; color: var(--teks); border-radius: 14px; padding: 8px 12px; font-size: 12px; font-weight: 600; box-shadow: var(--bayang); white-space: nowrap; }
+  .foto-hero .g1 { top: 18%; left: -28px; } .foto-hero .g2 { bottom: 12%; right: -24px; }
+  .foto-hero { position: relative; max-width: 440px; margin: 0 auto; }
+  .bingkai { position: relative; border-radius: 28px; overflow: hidden; border: 4px solid rgba(255,255,255,.18); box-shadow: 0 30px 60px rgba(0,0,0,.35); }
+  .bingkai img { display: block; width: 100%; height: auto; }
+  .panggung { position: absolute; left: 0; top: 0; width: 1122px; height: 1402px; transform-origin: 0 0; pointer-events: none; }
+  .layar { position: absolute; left: 0; top: 0; width: 360px; height: 788px; transform-origin: 0 0; transform: matrix3d(0.52081711,0.019984142,0,-6.624977e-05,-0.16703167,0.4765565,0,-8.8032894e-05,0,0,1,0,529,476,0,1); border-radius: 30px; overflow: hidden; background: #f3f7fc; color: #16213a; font-family: 'Poppins', sans-serif; }
+  .layar .kp { background: linear-gradient(120deg,#0a2e6e,#1257b8); color: #fff; padding: 46px 20px 18px; font-weight: 700; font-size: 20px; position: relative; }
+  .layar .kp small { display: block; font-weight: 400; font-size: 14px; opacity: .8; }
+  .layar .kp::before { content: ''; position: absolute; top: 12px; left: 50%; width: 22px; height: 22px; margin-left: -11px; border-radius: 50%; background: #0c1a33; }
+  .layar .isi { padding: 16px; }
+  .layar .kt { background: #fff; border-radius: 20px; padding: 16px; box-shadow: 0 6px 20px rgba(18,52,110,.08); }
+  .layar .lb { display: inline-block; font-size: 13px; font-weight: 600; padding: 3px 10px; border-radius: 99px; background: #e9f1ff; color: #1257b8; margin-right: 4px; }
+  .layar .lb.k { background: #fff5dc; color: #b7791f; }
+  .layar .sl { font-weight: 600; font-size: 18px; margin: 12px 0; line-height: 1.4; }
+  .layar .op { border: 2px solid #e4e9f2; border-radius: 14px; padding: 9px 12px; margin-bottom: 8px; display: flex; gap: 10px; align-items: center; font-size: 17px; }
+  .layar .op b { width: 28px; height: 28px; border-radius: 9px; background: #f3f7fc; display: grid; place-items: center; font-size: 14px; }
+  .layar .op.ok { border-color: #12925c; background: #e3f7ec; } .layar .op.ok b { background: #12925c; color: #fff; }
+  .layar .ai { margin-top: 10px; background: #e9f1ff; border-left: 4px solid #1257b8; border-radius: 12px; padding: 10px 12px; font-size: 15px; line-height: 1.45; }
+
+
+  /* ===== APA ITU SKD ===== */
+  .skd { padding: 56px 0 8px; }
+  .skd-kotak { max-width: 860px; margin: 0 auto; background: #fff; border-radius: 26px; padding: 30px 28px; box-shadow: var(--bayang); border: 1px solid var(--garis); }
+  .skd-kotak h2 { text-align: left; font-size: clamp(22px, 3.4vw, 30px); }
+  .skd-kotak .pengantar { color: var(--abu); margin: 10px 0 22px; max-width: 640px; }
+  .skd-kotak .pengantar b { color: var(--teks); }
+  .tiga { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .bagian { border-radius: 18px; padding: 18px; background: var(--latar); border-top: 4px solid var(--laut-2); }
+  .bagian .kepala { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .bagian .kepala b { font-size: 22px; font-weight: 800; color: var(--laut-1); }
+  .bagian .kepala span { font-size: 13px; font-weight: 600; color: var(--abu); }
+  .bagian h3 { font-size: 15px; margin: 2px 0 6px; }
+  .bagian p { margin: 0; font-size: 14px; color: var(--abu); line-height: 1.55; }
+  .bagian .batas { margin-top: 10px; font-size: 13px; font-weight: 600; color: var(--teks); }
+  .skd-kotak .penutup { margin: 18px 0 0; font-size: 14px; color: var(--abu); }
+  .skd-kotak .penutup b { color: var(--teks); }
+  @media (max-width: 820px) { .tiga { grid-template-columns: 1fr; } .skd-kotak { padding: 24px 18px; } }
+
+  .skd { padding: 34px 0 0; }
+  .skd-pita { max-width: 860px; margin: 0 auto; background: #fff; border: 1px solid var(--garis); border-radius: 20px; padding: 18px 20px; box-shadow: var(--bayang); }
+  .skd-pita p { margin: 0 0 12px; color: var(--abu); font-size: 15px; }
+  .skd-pita p b { color: var(--teks); }
+  .chip-skd { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip-skd span { background: var(--latar); border-left: 4px solid #f5b301; border-radius: 10px; padding: 6px 10px; font-size: 13.5px; color: var(--abu); }
+  .chip-skd b { color: var(--laut-1); }
+  .tiga-fitur { grid-template-columns: repeat(3, 1fr); }
+  #coba { padding-top: 48px; }
+  /* ===== MASALAH ===== */
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 40px; }
+  .kartu { background: #fff; border-radius: 22px; padding: 24px; box-shadow: var(--bayang); border: 1px solid rgba(228,233,242,.8); }
+  .kartu .ik { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; font-size: 24px; background: var(--biru-muda); margin-bottom: 14px; }
+  .kartu h3 { font-size: 17px; font-weight: 700; margin-bottom: 6px; }
+  .kartu p { margin: 0; color: var(--abu); font-size: 14.5px; }
+  .masalah .kartu .ik { background: var(--merah-muda); }
+
+  /* ===== FITUR ===== */
+  .fitur { background: #fff; }
+  .fitur-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 40px; }
+  .fitur .kartu { display: flex; gap: 16px; align-items: flex-start; box-shadow: none; background: var(--latar); }
+  .fitur .kartu .ik { flex: 0 0 48px; margin: 0; background: #fff; }
+
+  /* ===== KUIS ===== */
+  .kuis-kotak { max-width: 620px; margin: 36px auto 0; background: #fff; border-radius: 24px; padding: 26px; box-shadow: var(--bayang); }
+  .kuis-kotak .soal { font-size: 18px; font-weight: 600; margin: 10px 0 16px; }
+  .opsi { display: flex; gap: 12px; align-items: center; width: 100%; text-align: left; padding: 12px 14px; margin-bottom: 10px; border: 1.5px solid var(--garis); border-radius: 14px; background: #fff; font: inherit; font-size: 15px; cursor: pointer; transition: border-color .15s, background .15s; }
+  .opsi:hover { border-color: #b9cdf0; }
+  .opsi .h { width: 30px; height: 30px; border-radius: 10px; background: var(--latar); display: grid; place-items: center; font-weight: 700; text-transform: uppercase; font-size: 13px; flex: 0 0 30px; }
+  .opsi.benar { border-color: var(--hijau); background: var(--hijau-muda); } .opsi.benar .h { background: var(--hijau); color: #fff; }
+  .opsi.salah { border-color: var(--merah); background: var(--merah-muda); } .opsi.salah .h { background: var(--merah); color: #fff; }
+  .pembahasan { display: none; margin-top: 14px; background: var(--biru-muda); border-left: 4px solid var(--laut-2); border-radius: 14px; padding: 14px 16px; font-size: 14.5px; }
+  .pembahasan.tampil { display: block; animation: muncul .3s ease; }
+  @keyframes muncul { from { opacity: 0; transform: translateY(6px); } }
+
+  /* ===== LANGKAH ===== */
+  .putih { background: #fff; }
+  .langkah .kartu { background: var(--latar); box-shadow: none; }
+  .langkah-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 40px; }
+  .langkah .kartu { text-align: center; }
+  .langkah .no { width: 44px; height: 44px; border-radius: 50%; margin: 0 auto 12px; display: grid; place-items: center; font-weight: 800; color: #fff; background: linear-gradient(135deg, var(--laut-3), var(--laut-2)); }
+
+  /* ===== HARGA ===== */
+  .harga { background: linear-gradient(125deg, var(--laut-1), var(--laut-2) 60%, var(--laut-3)); color: #fff; }
+  .harga .sub { color: rgba(255,255,255,.85); }
+  .paket { max-width: 460px; margin: 36px auto 0; background: #fff; color: var(--teks); border-radius: 28px; padding: 30px; box-shadow: 0 30px 60px rgba(0,0,0,.25); text-align: center; }
+  .paket .nama { font-weight: 700; color: var(--laut-2); }
+  .paket .angka { font-size: 48px; font-weight: 800; margin: 6px 0 0; letter-spacing: -1px; white-space: nowrap; }
+  .paket .angka small { font-size: 16px; font-weight: 500; color: var(--abu); letter-spacing: 0; }
+  .paket ul { list-style: none; padding: 0; margin: 22px 0; text-align: left; }
+  .paket li { position: relative; padding-left: 32px; margin: 10px 0; font-size: 15px; }
+  .paket li::before { content: '✓'; position: absolute; left: 0; top: 1px; width: 22px; height: 22px; border-radius: 50%; background: var(--hijau-muda); color: var(--hijau); display: grid; place-items: center; font-size: 12px; font-weight: 800; }
+  .paket li.bonus { background: var(--kuning-muda); border-radius: 12px; padding: 10px 12px 10px 42px; }
+  .paket li.bonus::before { content: '🎁'; background: none; left: 10px; top: 9px; font-size: 16px; }
+  .paket .btn { width: 100%; font-size: 17px; }
+  .paket .btn-garis2 { margin-top: 10px; background: transparent; color: var(--teks); border: 1.5px solid var(--garis); box-shadow: none; font-size: 15px; }
+  .paket .kecil { font-size: 12.5px; color: var(--abu); margin-top: 12px; }
+
+  /* ===== FAQ ===== */
+  .faq-list { max-width: 720px; margin: 36px auto 0; }
+  details { background: #fff; border-radius: 18px; padding: 4px 20px; margin-bottom: 12px; box-shadow: var(--bayang); }
+  summary { cursor: pointer; font-weight: 600; padding: 16px 28px 16px 0; list-style: none; position: relative; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: '+'; position: absolute; right: 0; top: 12px; font-size: 22px; color: var(--laut-2); font-weight: 500; }
+  details[open] summary::after { content: '–'; }
+  details p { margin: 0 0 16px; color: var(--abu); }
+
+  footer { text-align: center; padding: 34px 20px 110px; color: var(--abu); font-size: 13px; }
+  footer b { color: var(--teks); }
+
+  /* ===== CTA MENEMPEL (HP) ===== */
+  .cta-tempel { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; display: none; background: rgba(255,255,255,.95); backdrop-filter: blur(10px); border-top: 1px solid var(--garis); padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); align-items: center; gap: 12px; }
+  .cta-tempel .harga-kecil { font-size: 12px; color: var(--abu); line-height: 1.3; }
+  .cta-tempel .harga-kecil b { display: block; color: var(--teks); font-size: 17px; }
+  .cta-tempel .btn { flex: 1; padding: 13px; }
+
+  @media (max-width: 820px) {
+    .hero-isi { grid-template-columns: 1fr; text-align: left; }
+    .grid-3, .fitur-grid, .langkah-grid, .tiga-fitur { grid-template-columns: 1fr; }
+    .foto-hero .g1 { left: 8px; } .foto-hero .g2 { right: 8px; }
+    .paket .angka { font-size: 38px; }
+    section { padding: 56px 0; }
+    .cta-tempel { display: flex; }
+    .nav a.lewat { display: none; }
+  }
+</style><style id="tema">
+:root{--laut-1:#05362a;--laut-2:#0c5e47;--laut-3:#16896a;--biru-muda:#e6f4ee;--toska-muda:#e6f4ee;--latar:#f3f8f5;--garis:#d9e9e1;--teks:#0f2a22;--abu:#55706a;
+--bayang:0 10px 30px rgba(8,60,45,.10),0 2px 6px rgba(8,60,45,.06)}
+.hero h1 em{display:block;font-size:.78em;margin-top:.15em;background:linear-gradient(90deg,#ffd54a,#fff2b8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{background:linear-gradient(135deg,#ffd23f,#f5b301);color:#2a1f00;box-shadow:0 10px 24px rgba(8,60,45,.28)}
+.btn:hover{box-shadow:0 14px 30px rgba(8,60,45,.34)}
+.btn-garis{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.45);box-shadow:none}
+.layar{background:#f3f8f5;color:#0f2a22}
+.layar .kp{background:linear-gradient(120deg,#05362a,#0c5e47)}
+.layar .lb{background:#e6f4ee;color:#0c5e47}
+.layar .ai{background:#e6f4ee;border-left-color:#0c5e47}
+.layar .op b{background:#f3f8f5}
+.opsi:hover{border-color:#16896a}
+.bagian{border-top-color:#f5b301}
+.paket .nama{color:#0c5e47}
 </style>
 </head>
 <body>
-<iframe id="isi" title="Tutor AI CPNS" allow="clipboard-write; payment"></iframe>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="wadah">
+    <nav class="nav">
+      <div class="merek"><span class="ikon">🎓</span> Tutor AI CPNS</div>
+      <a class="lewat" href="#harga">Lihat harga →</a>
+    </nav>
+    <div class="hero-isi">
+      <div>
+        <div class="pita">Latihan tes CPNS dari HP</div>
+        <h1>Mau lolos tes pertama CPNS? <em>Latihan 10 soal sehari, dibahas AI sampai paham</em></h1>
+        <p class="lead">Kamu tahu jawabannya B, tapi tahu <b>kenapa</b> B? Tutor AI CPNS membahas setiap soal tes CPNS, dan kamu bisa tanya balik sampai benar-benar paham.</p>
+        <div class="aksi">
+          <a class="btn js-coba" href="#">Coba gratis 1 hari</a>
+          <a class="btn btn-garis js-beli" href="#">Beli Rp35 ribu / 30 hari</a>
+        </div>
+        <div class="catatan">🎁 Gratis 1 hari, cukup isi nama dan nomor WA. Tanpa bayar, tanpa kartu.<br>Cocok? Lanjut 30 hari cuma Rp35.000, bayar pakai QRIS.</div>
+      </div>
+      <div class="foto-hero">
+        <div class="bingkai">
+          <img id="fotoHero" src="https://cdn.orderhero.id/users/6a8ed0eb1f1f4847f4200bcf/uploads/2026/11/24/b9b54ed376b04f9b03c5c253.webp" alt="Belajar SKD dari HP dengan pembahasan Tutor AI CPNS" width="1122" height="1402">
+          <div class="panggung" id="panggung" aria-hidden="true">
+            <div class="layar">
+              <div class="kp">🎓 Tutor AI CPNS<small>Soal 3 dari 10</small></div>
+              <div class="isi"><div class="kt">
+                <span class="lb">TIU</span><span class="lb">Deret Angka</span><span class="lb k">Ulangan</span>
+                <div class="sl">Bilangan berikutnya dari deret 2, 6, 12, 20, 30, … adalah …</div>
+                <div class="op"><b>A</b>40</div>
+                <div class="op ok"><b>B</b>42</div>
+                <div class="op"><b>C</b>44</div>
+                <div class="op"><b>D</b>36</div>
+                <div class="ai"><b>💬 Tanya AI:</b> Selisihnya 4, 6, 8, 10, selalu naik 2. Selisih berikutnya 12, jadi 30 + 12 = <b>42</b>.</div>
+              </div></div>
+            </div>
+          </div>
+        </div>
+        <div class="gelembung g1">✅ Pembahasan tiap soal</div>
+        <div class="gelembung g2">🔁 Soal salah diulang otomatis</div>
+      </div>
+    </div>
+  </div>
+  <svg class="ombak" viewBox="0 24 150 28" preserveAspectRatio="none" aria-hidden="true">
+    <defs><path id="gl" d="M-160 44c30 0 58-18 88-18s58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z"/></defs>
+    <g><use href="#gl" x="48" y="0" fill="rgba(255,255,255,0.28)"/><use href="#gl" x="48" y="3" fill="rgba(255,255,255,0.55)"/><use href="#gl" x="48" y="6" fill="#f3f8f5"/></g>
+  </svg>
+</header>
+
+<!-- ================= APA ITU SKD ================= -->
+<section class="skd">
+  <div class="wadah">
+    <div class="skd-pita">
+      <p><b>SKD = tes pertama seleksi CPNS:</b> 110 soal dalam 100 menit di komputer. Tiga bagiannya harus lolos batas nilai sekaligus.</p>
+      <div class="chip-skd"><span><b>TWK</b> 30 soal · wawasan kebangsaan</span><span><b>TIU</b> 35 soal · logika &amp; hitungan</span><span><b>TKP</b> 45 soal · sikap kerja</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COBA SOAL ================= -->
+<section id="coba">
+  <div class="wadah">
+    <h2>Coba satu soal dulu</h2>
+    <p class="sub">Begini rasanya latihan di Tutor AI CPNS. Pilih jawabanmu.</p>
+    <div class="kuis-kotak">
+      <span class="lbl">TIU</span><span class="lbl">Soal Cerita</span>
+      <div class="soal">Harga 3 buku dan 2 pena Rp34.000. Harga 1 buku dan 2 pena Rp18.000. Harga 1 buku adalah …</div>
+      <div id="kuis">
+        <button class="opsi" data-h="a"><span class="h">a</span>Rp6.000</button>
+        <button class="opsi" data-h="b"><span class="h">b</span>Rp7.000</button>
+        <button class="opsi" data-h="c"><span class="h">c</span>Rp8.000</button>
+        <button class="opsi" data-h="d"><span class="h">d</span>Rp9.000</button>
+        <button class="opsi" data-h="e"><span class="h">e</span>Rp10.000</button>
+      </div>
+      <div class="pembahasan" id="pembahasan">
+        <b id="vonis"></b><br>
+        Kurangkan kedua persamaan: (3 buku + 2 pena) − (1 buku + 2 pena) = 34.000 − 18.000. Hasilnya 2 buku = Rp16.000, jadi 1 buku = <b>Rp8.000</b>.<br><br>
+        Di aplikasi, kamu bisa lanjut bertanya ke AI, misalnya "ada cara lebih cepat?", dan soal ini akan muncul lagi kalau kamu salah.
+        <div style="margin-top:14px"><a class="btn js-coba" href="#">Coba gratis 1 hari</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FITUR ================= -->
+<section class="fitur">
+  <div class="wadah">
+    <h2>Kenapa lebih cepat paham?</h2>
+    <p class="sub">Cukup 15 menit sehari, langsung dari HP.</p>
+    <div class="fitur-grid tiga-fitur">
+      <div class="kartu"><div class="ik">💬</div><div><h3>Dibahas sampai paham</h3><p>Setiap soal ada pembahasan, dan kamu bisa tanya balik ke AI: "kenapa bukan C?"</p></div></div>
+      <div class="kartu"><div class="ik">🔁</div><div><h3>Soal salah diulang otomatis</h3><p>Muncul lagi 1, 3, dan 7 hari kemudian supaya benar-benar nempel.</p></div></div>
+      <div class="kartu"><div class="ik">⏱️</div><div><h3>Tryout SKD + rapor</h3><p>Waktu dan penilaian seperti ujian, lalu lihat bagian yang masih lemah.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HARGA ================= -->
+<section class="harga" id="harga">
+  <div class="wadah">
+    <h2>Coba dulu, baru bayar</h2>
+    <p class="sub">Gratis 1 hari. Cocok? Lanjut 30 hari, semua fitur, tanpa biaya tambahan.</p>
+    <div class="paket">
+      <div class="nama">Akses 30 Hari</div>
+      <div class="angka">Rp35.000 <small>/ 30 hari</small></div>
+      <ul>
+        <li>10 soal sehari TWK, TIU, TKP + pembahasan &amp; Tanya AI</li>
+        <li>Soal salah diulang, tryout SKD, dan rapor</li>
+        <li>Bisa dipakai di 1 HP dan 1 laptop</li>
+        <li class="bonus"><b>Bonus:</b> PDF Jadwal Belajar SKD 30 Hari + Strategi & Rumus Cepat</li>
+      </ul>
+      <a class="btn js-coba" href="#">Coba gratis 1 hari</a>
+      <a class="btn btn-garis2 js-beli" href="#">Langsung beli Rp35.000</a>
+      <div class="kecil">Bayar lewat QRIS / Virtual Account. Kode akses langsung dikirim ke email.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section>
+  <div class="wadah">
+    <h2>Pertanyaan singkat</h2>
+    <div class="faq-list">
+      <details><summary>Apa bedanya coba gratis dan paket 30 hari?</summary><p>Coba gratis berlaku 24 jam: latihan soal, pembahasan, tryout, dan maksimal 10 pertanyaan ke AI. Paket 30 hari membuka semuanya selama 30 hari, termasuk 30 pertanyaan AI per hari dan bonus PDF jadwal belajar. Coba gratis berlaku sekali untuk satu nomor WA.</p></details>
+      <details><summary>Perlu instal aplikasi?</summary><p>Tidak perlu. Tutor AI CPNS dibuka lewat browser di HP atau laptop.</p></details>
+      <details><summary>Apakah ini aplikasi resmi BKN dan menjamin lulus?</summary><p>Bukan, dan tidak ada yang bisa menjamin kelulusan. Ini aplikasi latihan mandiri yang tidak berafiliasi dengan BKN atau KemenPANRB. Informasi resmi CPNS hanya ada di sscasn.bkn.go.id.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <b>Tutor AI CPNS</b> · oleh Solusi Cerdas dan Sehat<br>
+  Aplikasi latihan mandiri. Tidak berafiliasi dengan BKN atau KemenPANRB, dan tidak menjamin kelulusan.
+</footer>
+
+<div class="cta-tempel">
+  <div class="harga-kecil">30 hari<b>Rp35.000</b></div>
+  <a class="btn js-coba" href="#">Coba gratis 1 hari</a>
+</div>
+
 <script>
-  // Halaman mitra di Order Hero. Kode mitra ikut di belakang (huruf & angka acak, bukan nama).
-  var HALAMAN = 'https://solusicerdassehat.orderhero.id/page/tutor-ai-cpns-mitra';
-  var m = '';
-  try { m = (new URLSearchParams(location.search).get('m') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 20); } catch (e) {}
-  document.getElementById('isi').src = HALAMAN + (m ? '?kode=' + m : '');
+  // ===== Jalur mitra: halaman bayar khusus mitra =====
+  var LINK_BELI = 'https://solusicerdassehat.orderhero.id/form/tutor-ai-cpns-mitra';
+
+  var LINK_COBA = 'https://script.google.com/macros/s/AKfycbzPvU1H_-QZk2WbzHVbtGJn1PX6Z3U0Pa9-3uUPX76gEL8qyWUHqXvufJLaRev1QpCF/exec?coba=1';
+  // ===== Kode mitra: link dibagikan sebagai agungswn.github.io/tutor-cpns/?m=KODE (kode acak, bukan nama) =====
+  var KODE = '';
+  try {
+    var q = new URLSearchParams(location.search);
+    KODE = (q.get('m') || q.get('kode') || q.get('ref') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 20);
+    if (KODE) localStorage.setItem('kodeMitra', KODE); else KODE = localStorage.getItem('kodeMitra') || '';
+  } catch (e) {}
+  if (KODE) {
+    // Penanda afiliator ikut otomatis: terekam di pesanan Order Hero (utm_campaign = kode mitra)
+    LINK_BELI += '?utm_source=mitra&utm_medium=afiliasi&utm_campaign=' + encodeURIComponent(KODE);
+    LINK_COBA += '&ref=' + encodeURIComponent(KODE);
+  }
+
+  document.querySelectorAll('.js-beli').forEach(function (a) { a.href = LINK_BELI; });
+  document.querySelectorAll('.js-coba').forEach(function (a) { a.href = LINK_COBA; a.target = '_blank'; a.rel = 'noopener'; });
+
+
+  var KUNCI = 'c', selesai = false;
+  document.querySelectorAll('#kuis .opsi').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (selesai) return;
+      selesai = true;
+      var h = b.getAttribute('data-h');
+      document.querySelectorAll('#kuis .opsi').forEach(function (x) {
+        if (x.getAttribute('data-h') === KUNCI) x.classList.add('benar');
+      });
+      if (h !== KUNCI) b.classList.add('salah');
+      document.getElementById('vonis').textContent = h === KUNCI ? '✅ Benar! Ini alasannya:' : '❌ Kurang tepat. Jawaban yang benar C. Ini alasannya:';
+      document.getElementById('pembahasan').classList.add('tampil');
+    });
+  });
+  // Menempelkan tampilan aplikasi ke layar HP di foto, ikut menyesuaikan ukuran gambar
+  (function () {
+    var img = document.getElementById('fotoHero'), pg = document.getElementById('panggung');
+    function pas() { if (img.clientWidth) pg.style.transform = 'scale(' + (img.clientWidth / 1122) + ')'; }
+    img.addEventListener('load', pas); window.addEventListener('resize', pas); pas();
+  })();
 </script>
 </body>
 </html>
